@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /actions/
+Disallow: /core/
+Disallow: /includes/
+Disallow: /logs/
+Disallow: /vendor/
+Disallow: /ajax/
+
+Sitemap: http://localhost/yntech/sitemap.xml

@@ -1,0 +1,5 @@
+[2026-04-30 08:19:47] [CRITICAL] Uncaught Exception: Call to undefined function navItem() in C:\xampp\htdocs\yntech\admin\sidebar.php on line 91
+[2026-04-30 08:22:07] [CRITICAL] Uncaught Exception: Unmatched '}' in C:\xampp\htdocs\yntech\admin\sidebar.php on line 49
+[2026-04-30 09:27:05] [CRITICAL] Uncaught Exception: Class "AdminAuth" not found in C:\xampp\htdocs\yntech\admin\index.php on line 92
+[2026-04-30 15:01:49] [CRITICAL] Exception: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\yntech\admin\index.php on line 522
+[2026-04-30 15:02:40] [CRITICAL] Exception: Call to a member function fetch_assoc() on bool in C:\Users\Edanur\.gemini\antigravity\brain\345f3250-efae-4926-932c-0f5efb20dc22\scratch\read_logs.php on line 4

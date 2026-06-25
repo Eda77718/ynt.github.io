@@ -1,0 +1,21 @@
+# Disable PHP execution in uploads directory
+<Files *>
+    SetHandler default-handler
+</Files>
+
+# Additional security: block execution of any scripts
+<IfModule mod_php5.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+
+# Block access to .htaccess itself (redundant but safe)
+<Files .htaccess>
+    Order allow,deny
+    Deny from all
+</Files>

@@ -1,0 +1,101 @@
+/* 
+    YNTech Admin Login Styles 
+    Glassmorphism, blob animations, and auth-specific styling.
+*/
+
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* Material Symbols Fix */
+.material-symbols-outlined { 
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; 
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50%       { transform: translateY(-10px) rotate(3deg); }
+}
+
+@keyframes shimmer {
+    0%   { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+.fade-in { 
+    animation: fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; 
+}
+
+.float { 
+    animation: float 5s ease-in-out infinite; 
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+
+.gradient-text {
+    background: linear-gradient(135deg, #006492 0%, #00a3d9 50%, #006492 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.input-field {
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #006492;
+    box-shadow: 0 0 0 3px rgba(0, 100, 146, 0.1);
+}
+
+.btn-login {
+    background: linear-gradient(135deg, #006492, #0088c8);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-login::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-login:hover::before { left: 100%; }
+
+.btn-login:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 20px 40px rgba(0, 100, 146, 0.35); 
+}
+
+.btn-login:active { 
+    transform: translateY(0); 
+}
+
+/* Decorative blobs */
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.15;
+}

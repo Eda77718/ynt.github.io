@@ -1,0 +1,17 @@
+[2026-06-23 20:12:47] [ERROR] Email Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo failed: Bilinen böyle bir ana bilgisayar yok. 
+[2026-06-23 20:24:51] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:52] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:52] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:53] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:53] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:53] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:24:54] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:07] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:07] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:07] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:07] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:08] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:08] [WARNING] CSRF Validation Failed - IP: ::1
+[2026-06-23 20:25:53] [CRITICAL] Exception: Call to undefined method YNTech\Models\Product::getById() in C:\xampp\htdocs\yntech\services\CartService.php on line 21
+[2026-06-23 20:26:02] [CRITICAL] Exception: Call to undefined method YNTech\Models\Product::getById() in C:\xampp\htdocs\yntech\services\CartService.php on line 21
+[2026-06-23 20:27:20] [ERROR] Iyzico API Key missing!

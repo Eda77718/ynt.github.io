@@ -1,0 +1,8 @@
+# Deny access to .env and other config files in this directory
+<FilesMatch "^\.env|config\.php$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes

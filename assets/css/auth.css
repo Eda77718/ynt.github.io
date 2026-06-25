@@ -1,0 +1,58 @@
+/* 
+    YNTech Authentication Styles 
+    Common animations and layouts for Login, Register, Recovery.
+*/
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes blob {
+    0% { transform: scale(1); }
+    33% { transform: scale(1.1); }
+    66% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* Animation Helper Classes */
+.animate-fade-in { 
+    animation: fadeIn 0.8s ease-out forwards; 
+}
+
+.animate-fade-in-up { 
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; 
+}
+
+.animate-blob { 
+    animation: blob 7s infinite; 
+}
+
+.animate-shake { 
+    animation: shake 0.3s ease-in-out; 
+}
+
+.animate-pulse-slow { 
+    animation: pulse 10s infinite; 
+}
+
+/* Staggered Delays */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.animation-delay-2000 { animation-delay: 2s; }
+
+/* Modal specific tweaks if needed */
+#verify-modal input {
+    transition: all 0.3s ease;
+}

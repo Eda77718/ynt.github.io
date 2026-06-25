@@ -1,0 +1,52 @@
+[2026-04-29 10:07:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:07:21] [PHP_ERROR] PHP Error: mkdir(): File exists in C:\xampp\htdocs\yntech\includes\logger.php on line 10
+[2026-04-29 10:07:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:08:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:08:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:09:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:09:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:10:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:11:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:11:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:12:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:12:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:13:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:13:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:14:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:14:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:15:24] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:15:24] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:16:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:16:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:17:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:17:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:18:23] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:18:23] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:19:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:20:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:20:22] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 86
+[2026-04-29 10:21:21] [CRITICAL] Uncaught Exception: Call to undefined function apiResponse() in C:\xampp\htdocs\yntech\ajax\handler.php on line 69
+[2026-04-29 10:22:47] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\admin\index.php on line 31
+[2026-04-29 10:22:47] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\admin\index.php on line 31
+[2026-04-29 10:22:49] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\admin\index.php on line 31
+[2026-04-29 10:22:49] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\admin\index.php on line 31
+[2026-04-29 10:22:50] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:22:50] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:22:52] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:22:52] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:23:14] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:23:14] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\navbar.php on line 10
+[2026-04-29 10:23:15] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\kategoriler.php on line 8
+[2026-04-29 10:23:15] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\kategoriler.php on line 8
+[2026-04-29 10:23:18] [PHP_ERROR] PHP Error: Undefined variable $conn in C:\xampp\htdocs\yntech\kategoriler.php on line 8
+[2026-04-29 10:23:18] [CRITICAL] Uncaught Exception: Call to a member function query() on null in C:\xampp\htdocs\yntech\kategoriler.php on line 8
+[2026-04-29 10:29:59] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\kategori.php on line 192
+[2026-04-29 10:30:02] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\urun.php on line 141
+[2026-04-29 10:33:21] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\urun.php on line 141
+[2026-04-29 10:33:41] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\kategori.php on line 192
+[2026-04-29 10:53:24] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\kategori.php on line 192
+[2026-04-29 10:53:45] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\urun.php on line 149
+[2026-04-29 10:57:33] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\urun.php on line 149
+[2026-04-29 12:30:56] [CRITICAL] Uncaught Exception: Call to undefined function getColorHex() in C:\xampp\htdocs\yntech\kategori.php on line 184
+[2026-04-29 13:01:17] [CRITICAL] Uncaught Exception: Call to undefined function add_activity_log() in C:\xampp\htdocs\yntech\admin\login.php on line 42
+[2026-04-29 15:01:44] [CRITICAL] Uncaught Exception: Path cannot be empty in C:\xampp\htdocs\yntech\actions\sync\generate_cats.php on line 52

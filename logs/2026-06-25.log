@@ -1,0 +1,10 @@
+[2026-06-25 20:47:17] [CRITICAL] DB Connection Failed: Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı
+[2026-06-25 20:47:17] [CRITICAL] Uncaught Exception: mysqli object is already closed in C:\xampp\htdocs\yntech\includes\logger.php on line 23
+[2026-06-25 20:47:25] [CRITICAL] DB Connection Failed: Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı
+[2026-06-25 20:47:25] [CRITICAL] Uncaught Exception: mysqli object is already closed in C:\xampp\htdocs\yntech\includes\logger.php on line 23
+[2026-06-25 20:47:33] [CRITICAL] DB Connection Failed: Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı
+[2026-06-25 20:47:33] [CRITICAL] Uncaught Exception: mysqli object is already closed in C:\xampp\htdocs\yntech\includes\logger.php on line 23
+[2026-06-25 20:47:44] [CRITICAL] DB Connection Failed: Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı
+[2026-06-25 20:47:44] [CRITICAL] Uncaught Exception: mysqli object is already closed in C:\xampp\htdocs\yntech\includes\logger.php on line 23
+[2026-06-25 20:47:46] [CRITICAL] DB Connection Failed: Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı
+[2026-06-25 20:47:46] [CRITICAL] Uncaught Exception: mysqli object is already closed in C:\xampp\htdocs\yntech\includes\logger.php on line 23

@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /yntech/admin/
+
+# Specific files
+RewriteRule ^login$ login.php [L,NC]
+RewriteRule ^logout$ logout.php [L,NC]
+
+# Redirect admin/X to admin/index.php?page=X
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/.]+)$ index.php?page=$1 [L,QSA]

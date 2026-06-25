@@ -1,0 +1,9 @@
+# Block all web access to sync scripts
+# These should be run via CLI/Cron or internal calls
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>

@@ -1,0 +1,25 @@
+# Block sensitive files
+<FilesMatch "^\.env|.*\.log|composer\.(json|lock)$">
+    Require all denied
+</FilesMatch>
+
+# Block sensitive directories
+RewriteRule ^(core|models|services|includes|vendor|backups)/ - [F,L]
+
+RewriteEngine On
+RewriteBase /yntech/
+
+# Special Admin Routes
+RewriteRule ^admin/login$ admin/login.php [L,NC]
+RewriteRule ^admin/logout$ admin/logout.php [L,NC]
+
+# Basic routes
+RewriteRule ^urun-([a-z0-9-]+)/?$ urun.php?slug=$1 [L,QSA]
+RewriteRule ^kategori-([a-z0-9-]+)/?$ kategori.php?slug=$1 [L,QSA]
+RewriteRule ^login$ giris.php [L,NC]
+RewriteRule ^logout$ actions/logout.php [L,NC]
+
+# Generic PHP extension hiding
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
